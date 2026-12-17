@@ -54,21 +54,21 @@ const recordEntries: RecordEntry[] = [
     title: "Pitch It — Gombe",
     category: "Competition",
     achievement: "1st Place",
-    dateLabel: "Add year",
-    imageLabel: "Add certificate",
+    dateLabel: "2022",
+    imageLabel: "-",
   },
   {
     title: "Jos Dev 1.0",
     category: "Developer Competition",
     achievement: "2nd Place",
-    dateLabel: "Add year",
-    imageLabel: "Add certificate",
+    dateLabel: "2022",
+    imageLabel: "-",
   },
   {
     title: "HackJos",
     category: "Hackathon",
     achievement: "Participant",
-    dateLabel: "Add year",
+    dateLabel: "2025",
     detail: "Participated in HackJos, where I worked on SabiBoss, a solution focused on helping small businesses manage their operations.",
     imageLabel: "Add event photo",
     image: {
@@ -80,14 +80,14 @@ const recordEntries: RecordEntry[] = [
     title: "Tech Ignite",
     category: "Technology Event",
     achievement: "Participant",
-    dateLabel: "Add year",
+    dateLabel: "2024",
     imageLabel: "Add event photo",
   },
   {
     title: "GITEX",
     category: "Technology Event",
     achievement: "Participant",
-    dateLabel: "Add year",
+    dateLabel: "2025",
     imageLabel: "Add event photo",
     image: {
       src: "/images/gitex.jpg",
@@ -98,16 +98,16 @@ const recordEntries: RecordEntry[] = [
     title: "Mainstream Excellent Hub",
     category: "Professional Experience",
     role: "Tutor",
-    dateLabel: "Add year",
+    dateLabel: "2022-till date",
     detail: "Teaching JavaScript and Next.js.",
-    imageLabel: "Add certificate",
+    imageLabel: "-",
   },
   {
     title: "Gombe State University",
     category: "Education",
     role: "Computer Science",
-    dateLabel: "Add year",
-    imageLabel: "Add certificate",
+    dateLabel: "2022-2026",
+    imageLabel: "-",
   },
 ];
 
@@ -514,6 +514,7 @@ export default function Home() {
                 ))}
               </div>
               <div className="p-links">
+                <a href="https://octalearn-tau.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
                 <a href="https://github.com/Ammar-git-face/octaLearnApi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
             </div>
@@ -557,6 +558,7 @@ export default function Home() {
                 ))}
               </div>
               <div className="p-links">
+              <a href="https://smart-meter-pay.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
                 <a href="https://github.com/Ammar-git-face/smart-meter-pay" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
               </div>
             </div>
